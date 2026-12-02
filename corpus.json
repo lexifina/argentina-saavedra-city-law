@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/saavedra/acts",
+ "path": "argentina/buenos-aires/saavedra/acts",
+ "acts": 205,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Saavedra (SIBOM)",
+ "name": "Saavedra",
+ "code": "AR-B-SAAVEDRA",
+ "language": "es",
+ "coverage": "205 acts, 205 dated versions from 2017-09-28 to 2026-10-16; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2017-09-28",
+ "record_to": "2026-11-01",
+ "checked_on": "2026-11-01",
+ "record_note": "Publisher: Boletín Oficial Municipal de Saavedra (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
